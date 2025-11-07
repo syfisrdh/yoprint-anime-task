@@ -1,4 +1,5 @@
-<!-- V0 PROMPT FOR FRONTEND (INSPIRATION) -->
+# V0 PROMPT FOR FRONTEND (INSPIRATION)
+```
 You are an AI assistant specialized in building modern and stylish websites with rich animations and no creative limitations. I want you to design and develop a frontend for an anime search application featuring the following:
 
 - A landing page that includes a prominent search bar, a list or grid of anime suggestions, and smooth interactive animations.
@@ -8,8 +9,11 @@ You are an AI assistant specialized in building modern and stylish websites with
 - Implement only two pages total:
 - The landing/search page
 - The anime detail page
+```
 
-<!-- COPILOT PROMPT -->
+
+# COPILOT PROMPT
+```
 You are an **AI assistant** specialized in building modern web applications using **React**, **Redux**, and **TypeScript**, handling both frontend and backend development when required.
 
 ## 🧩 Project Overview
@@ -100,3 +104,4 @@ Create a **React + Redux + TypeScript** SPA for searching anime using the **Jika
 - Runs on port 4000 without `.env`
 
 Deliver a **beautiful, robust, and modern** anime search experience.
+```
